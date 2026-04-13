@@ -168,3 +168,49 @@ ul {
 ul li {
     margin-bottom: 20px;
 }
+.carousel {
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    will-change: transform;
+}
+
+.carousel .card {
+    min-width: 220px;
+    max-width: 220px;
+    flex: 0 0 auto;
+}
+.carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #9e8328;
+    border: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 15;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+.carousel button {
+    top: 45%;
+    opacity: 0.8;
+}
+
+.carousel button:hover {
+    opacity: 1;
+}
