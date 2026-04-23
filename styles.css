@@ -1,0 +1,216 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(rgba(255, 255, 255, 0.562), rgba(255, 255, 255, 0.9)), url('https://cloudfront-us-east-1.images.arcpublishing.com/infobae/5NKRMNRIF5EYBNYK2WOETXINGY.png');
+    background-size: cover;
+    background-position: center;
+    color: #9e8328;
+}
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 200px 1fr; 
+    min-height: 100vh;
+    gap: 20px;
+}
+.personajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background-color: rgba(0, 0, 0, 0.95);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 10px 30px rgba(175, 148, 30, 0.39);
+    text-align: center;
+    transition: transform 0.3s ease;
+    color: #464540;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+.hero {
+    padding: 40px;
+    font-size: 18px;
+    grid-column: 1 / -1;
+}
+.hero a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #9e8328, #d4af37);
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.hero a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+h1, h2 {
+    color: #d4af37;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #9e8328, #9e8328);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.img-box {
+    width: 100%;
+    height: 320px;
+    margin: 0 auto 15px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    margin-top: 50px;
+    padding: 30px 20px;
+    background: rgba(0, 0, 0, 0.95);
+    text-align: center;
+    border-top: 2px solid #9e8328;
+    color: #f5d77a;
+}
+
+.footer h3 {
+    margin-bottom: 5px;
+    color: #d4af37;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #f5d77a;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #9e8328;
+}
+
+.copy {
+    font-size: 12px;
+    opacity: 0.7;
+}
+.logo {
+    color: #d4af37;
+    margin-bottom: 30px;
+}
+aside {
+    background: rgba(0, 0, 0, 0.95);
+    padding: 20px 20px;
+    border-right: 2px solid #9e8328;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+aside a {
+    text-decoration: none;
+    color: #f5d77a;
+    font-weight: 500;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+aside a:hover {
+    background: rgba(158, 131, 40, 0.2);
+    color: #d4af37;
+    transform: translateX(5px);
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+ul li {
+    margin-bottom: 20px;
+}
+.carousel {
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    will-change: transform;
+}
+
+.carousel .card {
+    min-width: 220px;
+    max-width: 220px;
+    flex: 0 0 auto;
+}
+.carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #9e8328;
+    border: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 15;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+.carousel button {
+    top: 45%;
+    opacity: 0.8;
+}
+
+.carousel button:hover {
+    opacity: 1;
+}
